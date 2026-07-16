@@ -1,0 +1,6 @@
+{
+  "name": "Universe Coworks",
+  "description": "Premium coworking space application for Universe Coworks in Trichy, Tamil Nadu. Book desks, private cabins, meeting rooms, view membership plans, manage support tickets, join events, and access the admin dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
